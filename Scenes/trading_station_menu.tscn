@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c7tbpm1j5yyue"]
 
 [ext_resource type="Script" uid="uid://b8342erdc375e" path="res://Scripts/trading_station_menu.gd" id="1_5ef75"]
-[ext_resource type="Script" uid="uid://rdds2cotks3s" path="res://trading_option.gd" id="2_8q8ky"]
+[ext_resource type="Script" uid="uid://rdds2cotks3s" path="res://Scripts/trading_option.gd" id="2_8q8ky"]
 [ext_resource type="AudioStream" uid="uid://8mmtkfthwcs2" path="res://Assets/Audio/soundshelfstudio-ui-error-pop-515668.mp3" id="3_hmxx2"]
 [ext_resource type="AudioStream" uid="uid://m84370qi5tk3" path="res://Assets/Audio/freesound_community-cash-register-purchase-87313.mp3" id="4_ik3a3"]
 [ext_resource type="Texture2D" uid="uid://cmxhno0sjhg16" path="res://Assets/Sprites/menu_sprite.png" id="5_ik3a3"]

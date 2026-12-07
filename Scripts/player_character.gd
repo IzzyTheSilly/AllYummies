@@ -130,6 +130,8 @@ func process_animation(direction: Vector2):
 
 func drop_yummy():
 	if GlobalData.collected_yummies_list.size() > 0:
+		if !is_instance_valid(GlobalData.collected_yummies_list[0]):
+			return
 		GlobalData.collected_yummies_list[0].drop(position)
 		AudioManager.try_change_sfx_audio(plop_sfx, true, 0.8)
 
